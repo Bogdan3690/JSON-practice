@@ -4,7 +4,7 @@ const film = {
     actors: ['Emma Watson', 'Rupert Grint', 'Daniel Radcliffe'],
 }
 
-console.log(JSON.stringify(film));
+// console.log(JSON.stringify(film));
 
 
 
@@ -16,6 +16,34 @@ try {
 
 } catch (error) {
   // Error handling
-console.log('error parse');
+// console.log('error parse');
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+console.log(localStorage);
+localStorage.setItem('theme', 'light')
+
+const settings = {
+theme: 'dark',
+isAuthenticated: true,
+options: [1, 2, 3],
+}
+
+localStorage.setItem('settings', JSON.stringify(settings))
+
+ const data = localStorage.getItem('settings')
+ console.log(JSON.parse(data));
+ console.log(data);
+ 
+ localStorage.removeItem('theme');
